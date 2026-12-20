@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 Guide de contribution / Contributing guide
+    url: https://github.com/Moutonlucide/data-vegetaux-europe/blob/main/CONTRIBUTING.md
+    about: Règles de sources, niveaux de preuve et licence avant de contribuer.

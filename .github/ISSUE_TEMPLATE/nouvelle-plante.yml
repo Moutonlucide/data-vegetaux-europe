@@ -1,0 +1,83 @@
+name: "🌱 Nouvelle plante / New plant"
+description: Proposer une plante absente de la base — propose a plant missing from the database
+title: "[PLANTE] "
+labels: ["nouvelle-plante"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de contribuer à la plus grande base ouverte de plantes utiles ! 🌍
+        Remplissez ce que vous savez — une fiche incomplète mais sourcée est bienvenue.
+        *Fill in what you know — an incomplete but sourced entry is welcome.*
+  - type: input
+    id: nom_commun
+    attributes:
+      label: Nom commun / Common name
+      description: Dans votre langue, précisez laquelle si ce n'est pas le français.
+      placeholder: "Ex. : Chayote (français)"
+    validations:
+      required: true
+  - type: input
+    id: nom_latin
+    attributes:
+      label: Nom latin (scientifique) / Scientific name
+      description: Obligatoire — c'est la clé qui relie toutes les langues.
+      placeholder: "Ex. : Sechium edule"
+    validations:
+      required: true
+  - type: input
+    id: famille_type
+    attributes:
+      label: Famille et type / Family and type
+      placeholder: "Ex. : Cucurbitacées, légume-fruit grimpant vivace"
+  - type: input
+    id: origine_climat
+    attributes:
+      label: Origine et climat / Origin and climate
+      description: Région d'origine, climats où elle pousse, rusticité si connue.
+      placeholder: "Ex. : Amérique centrale, climat doux, gélive sous -5 °C"
+  - type: textarea
+    id: culture
+    attributes:
+      label: Culture / Growing
+      description: Sol, pH, eau, ensoleillement, mise en place, dimensions, températures de germination/croissance.
+  - type: textarea
+    id: saisons
+    attributes:
+      label: Semis, plantation, récolte / Sowing, planting, harvest
+      description: Périodes AVEC le climat ou l'hémisphère concerné.
+      placeholder: "Ex. : plantation mai (Europe tempérée), récolte sept.–nov."
+  - type: textarea
+    id: associations
+    attributes:
+      label: Compagnons, à éviter, animaux / Companions, avoid, wildlife
+      description: Pollinisateurs, auxiliaires, ravageurs observés. Précisez si c'est traditionnel ou observé.
+  - type: textarea
+    id: usages
+    attributes:
+      label: Usages et goût / Uses and taste
+      description: Parties comestibles ou utiles. Aucune allégation santé.
+  - type: textarea
+    id: source
+    attributes:
+      label: Source / Source
+      description: Lien ou référence vérifiable, ou votre observation (climat général + année, sans adresse personnelle).
+    validations:
+      required: true
+  - type: dropdown
+    id: niveau_preuve
+    attributes:
+      label: Niveau de preuve / Evidence level
+      options:
+        - sourcé (référence externe vérifiable)
+        - observation (mon expérience de terrain)
+        - traditionnel (savoir transmis, non vérifié)
+    validations:
+      required: true
+  - type: checkboxes
+    id: droits
+    attributes:
+      label: Droits / Rights
+      options:
+        - label: "Je certifie apporter des faits que j'ai le droit de partager, sans texte/tableau/photo copié, et j'accepte leur publication sous la licence ouverte du dépôt (CC BY 4.0 envisagée)."
+          required: true

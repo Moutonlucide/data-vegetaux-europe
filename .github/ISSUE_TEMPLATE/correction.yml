@@ -1,0 +1,73 @@
+name: "✏️ Correction / complément"
+description: Corriger ou compléter une fiche existante — fix or complete an existing entry
+title: "[CORRECTION] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Une correction sourcée vaut de l'or. 🌻
+        *Thank you — a sourced correction is gold.*
+  - type: dropdown
+    id: table
+    attributes:
+      label: Table concernée / Table
+      options:
+        - vegetaux (plantes)
+        - valeurs-nutritionnelles
+        - cultures-couverture
+        - production-previsionnelle
+        - autre / other
+    validations:
+      required: true
+  - type: input
+    id: plante
+    attributes:
+      label: Plante ou produit / Plant or product
+      description: Nom commun et, si possible, nom latin.
+      placeholder: "Ex. : Tomate — Solanum lycopersicum"
+    validations:
+      required: true
+  - type: input
+    id: champ
+    attributes:
+      label: Champ concerné / Field
+      placeholder: "Ex. : besoin_en_eau, periode_recolte, compagnons…"
+    validations:
+      required: true
+  - type: textarea
+    id: valeur_actuelle
+    attributes:
+      label: Valeur actuelle / Current value
+      description: Copiez la valeur présente dans la base (ou « vide » si le champ est absent).
+  - type: textarea
+    id: valeur_proposee
+    attributes:
+      label: Valeur proposée / Proposed value
+      description: Unités métriques, °C, climat/hémisphère pour les saisons.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source / Source
+      description: "Lien ou référence vérifiable, ou votre observation (climat général + année, sans adresse personnelle). Nutrition : table officielle uniquement (CIQUAL, USDA…)."
+    validations:
+      required: true
+  - type: dropdown
+    id: niveau_preuve
+    attributes:
+      label: Niveau de preuve / Evidence level
+      options:
+        - sourcé (référence externe vérifiable)
+        - observation (mon expérience de terrain)
+        - traditionnel (savoir transmis, non vérifié)
+    validations:
+      required: true
+  - type: checkboxes
+    id: droits
+    attributes:
+      label: Droits / Rights
+      options:
+        - label: "Je certifie apporter des faits que j'ai le droit de partager, sans texte/tableau/photo copié, et j'accepte leur publication sous la licence ouverte du dépôt (CC BY 4.0 envisagée)."
+          required: true
