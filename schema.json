@@ -1,0 +1,143 @@
+{
+  "dataset": "DATA Végétaux europe",
+  "rows": 337,
+  "columns": [
+    {
+      "key": "nom_commun",
+      "label": "Nom Commun"
+    },
+    {
+      "key": "autre_nom",
+      "label": "Autre nom"
+    },
+    {
+      "key": "nom_latin",
+      "label": "Nom Latin"
+    },
+    {
+      "key": "type",
+      "label": "Type"
+    },
+    {
+      "key": "famille",
+      "label": "Famille"
+    },
+    {
+      "key": "sol",
+      "label": "Sol"
+    },
+    {
+      "key": "ph_min_max",
+      "label": "pH min-max"
+    },
+    {
+      "key": "besoins_nutritionels",
+      "label": "Besoins Nutritionels"
+    },
+    {
+      "key": "besoin_en_eau",
+      "label": "Besoin en eau"
+    },
+    {
+      "key": "rusticite",
+      "label": "Rusticité"
+    },
+    {
+      "key": "ensoleillement",
+      "label": "Ensoleillement"
+    },
+    {
+      "key": "mise_en_place",
+      "label": "Mise en place"
+    },
+    {
+      "key": "strate",
+      "label": "Strate"
+    },
+    {
+      "key": "periodicite",
+      "label": "Périodicité"
+    },
+    {
+      "key": "periode_semis_plantation",
+      "label": "Période Semis / Plantation"
+    },
+    {
+      "key": "periode_recolte",
+      "label": "Période Récolte"
+    },
+    {
+      "key": "mode_de_culture",
+      "label": "Mode de culture"
+    },
+    {
+      "key": "compagnons",
+      "label": "Compagnons (+)"
+    },
+    {
+      "key": "a_eviter",
+      "label": "À éviter (-)"
+    },
+    {
+      "key": "associations_avec_animaux_benefices_concrets",
+      "label": "Associations avec animaux & Bénéfices concrets"
+    },
+    {
+      "key": "particularite_gustative",
+      "label": "Particularité gustative"
+    },
+    {
+      "key": "bienfaits_nutritionnels",
+      "label": "Bienfaits nutritionnels"
+    },
+    {
+      "key": "temperature_germination",
+      "label": "Température Germination"
+    },
+    {
+      "key": "temperature_croissance_c",
+      "label": "Température Croissance °C"
+    },
+    {
+      "key": "jours_germination",
+      "label": "Jours Germination"
+    },
+    {
+      "key": "jours_recolte",
+      "label": "Jours Récolte"
+    },
+    {
+      "key": "largeur_cm",
+      "label": "Largeur (cm)"
+    },
+    {
+      "key": "hauteur_cm",
+      "label": "Hauteur (cm)"
+    },
+    {
+      "key": "exigences",
+      "label": "Exigences"
+    },
+    {
+      "key": "sensibilites",
+      "label": "Sensibilités"
+    },
+    {
+      "key": "description",
+      "label": "Description"
+    },
+    {
+      "key": "notes",
+      "label": "Notes"
+    },
+    {
+      "key": "utilisation",
+      "label": "Utilisation"
+    }
+  ],
+  "notes": [
+    "Valeurs exportées depuis Google Sheets, formules résolues et aucune formule conservée.",
+    "Chaînes vides = information absente dans la source.",
+    "Les associations de compagnonnage sont des indications à vérifier, pas des faits scientifiques établis."
+  ]
+}
