@@ -139,5 +139,359 @@
     "Valeurs exportées depuis Google Sheets, formules résolues et aucune formule conservée.",
     "Chaînes vides = information absente dans la source.",
     "Les associations de compagnonnage sont des indications à vérifier, pas des faits scientifiques établis."
-  ]
+  ],
+  "tables_supplementaires": {
+    "valeurs-nutritionnelles": {
+      "source_sheet": "valeurs nutritionnelles ok",
+      "files": [
+        "data/valeurs-nutritionnelles.csv",
+        "data/valeurs-nutritionnelles.json"
+      ],
+      "rows": 220,
+      "columns": [
+        {
+          "key": "produit_pour_100g",
+          "label": "Pour 100 g de\nproduit"
+        },
+        {
+          "key": "type",
+          "label": "type"
+        },
+        {
+          "key": "bore_bo_mg",
+          "label": "bore (Bo)\nmg"
+        },
+        {
+          "key": "calcium_ca_mg_100g",
+          "label": "calcium (Ca)\nmg/100g"
+        },
+        {
+          "key": "chlore_cl_mg_100g",
+          "label": "chlore (cl)\nmg/100g"
+        },
+        {
+          "key": "chrome_cr_mg_100g",
+          "label": "chrome (Cr)\nmg/100g"
+        },
+        {
+          "key": "cobalt_co_mg_100g",
+          "label": "cobalt (Co)\nmg/100g"
+        },
+        {
+          "key": "cuivre_cu_mg_100g",
+          "label": "cuivre (Cu)\nmg/100g"
+        },
+        {
+          "key": "fer_fe_mg_100g",
+          "label": "fer (Fe)\nmg/100g"
+        },
+        {
+          "key": "fluor_f_mg_100g",
+          "label": "fluor (F)\nmg/100g"
+        },
+        {
+          "key": "iode_i_mg_100g",
+          "label": "iode (I)\nmg/100g"
+        },
+        {
+          "key": "manganese_mn_mg_100g",
+          "label": "manganèse (Mn)\nmg/100g"
+        },
+        {
+          "key": "magnesium_mg_mg_100g",
+          "label": "magnésium (Mg)\nmg/100g"
+        },
+        {
+          "key": "molybdene_mo_mg_100g",
+          "label": "molybdène (Mo)\nmg/100g"
+        },
+        {
+          "key": "nickel_ni_mg_100g",
+          "label": "nickel (Ni)\nmg/100g"
+        },
+        {
+          "key": "phosphore_p_mg_100g",
+          "label": "phosphore (P)\nmg/100g"
+        },
+        {
+          "key": "selenium_se_mg_100g",
+          "label": "sélénium (Se)\nmg/100g"
+        },
+        {
+          "key": "sodium_na_mg_100g",
+          "label": "sodium (Na)\nmg/100g"
+        },
+        {
+          "key": "soufre_s_mg_100g",
+          "label": "soufre (S)\nmg/100g"
+        },
+        {
+          "key": "zinc_zn_mg_100g",
+          "label": "zinc (Zn)\nmg/100g"
+        },
+        {
+          "key": "potassium_k_mg_100g",
+          "label": "potassium(K)\nmg/100g"
+        },
+        {
+          "key": "provitamine_a_mg_100g",
+          "label": "Provitamine A\nmg/100g"
+        },
+        {
+          "key": "vitamine_b1_mg_100g",
+          "label": "Vitamine B1\nmg/100 g"
+        },
+        {
+          "key": "vitamine_b2_mg_100g",
+          "label": "Vitamine B2\nmg/100 g"
+        },
+        {
+          "key": "vitamine_b3_mg_100g",
+          "label": "Vitamine B3\nmg/100 g"
+        },
+        {
+          "key": "vitamine_b5_mg_100g",
+          "label": "Vitamine B5\nmg/100 g"
+        },
+        {
+          "key": "vitamine_b6_mg_100g",
+          "label": "Vitamine B6\nmg/100g"
+        },
+        {
+          "key": "vitamine_b8_mg_100g",
+          "label": "Vitamine B8\nmg/100 g"
+        },
+        {
+          "key": "vitamine_b9_mg_100g",
+          "label": "Vitamine B9\nmg/100g"
+        },
+        {
+          "key": "vitamine_c_mg_100g",
+          "label": "vitamine C\nmg/100g"
+        },
+        {
+          "key": "vitamine_d_mg_100g",
+          "label": "Vitamine D\nmg/100g"
+        },
+        {
+          "key": "vitamine_e_mg_100g",
+          "label": "vitamine E\nmg/100g"
+        },
+        {
+          "key": "vitamine_k_mg_100g",
+          "label": "Vitamine K\nmg/100g"
+        },
+        {
+          "key": "energie_kcal_100g",
+          "label": "énergie\nkcal"
+        },
+        {
+          "key": "eau_g_100g",
+          "label": "eau\ng/100g"
+        },
+        {
+          "key": "fibres_g_100g",
+          "label": "fibres\ng/100g"
+        },
+        {
+          "key": "glucides_g_100g",
+          "label": "glucides\ng/100g"
+        },
+        {
+          "key": "amidon",
+          "label": "amidon"
+        },
+        {
+          "key": "protides_g_100g",
+          "label": "protides\ng/100g"
+        },
+        {
+          "key": "lipides_g_100g",
+          "label": "lipides\ng/100g"
+        },
+        {
+          "key": "dont_acides_gras_satures",
+          "label": "dont Acides Gras Saturés"
+        },
+        {
+          "key": "dont_acides_gras_monoinsatures",
+          "label": "dont acides gras monoinsaturés"
+        },
+        {
+          "key": "dont_acides_gras_polyinsatures",
+          "label": "dont acides gras polyinsaturés"
+        },
+        {
+          "key": "dont_cholesterol",
+          "label": "dont cholestérol"
+        },
+        {
+          "key": "flavonoides_mg",
+          "label": "Flavonoïdes (mg)"
+        },
+        {
+          "key": "dont_flavanols_mg",
+          "label": "dont Flavanols (mg)"
+        },
+        {
+          "key": "acides_phenoliques_mg",
+          "label": "Acides Phénoliques (mg)"
+        },
+        {
+          "key": "dont_acides_hydroxybenzoiques_mg",
+          "label": "dont Acides Hydroxybenzoïques (mg)"
+        },
+        {
+          "key": "energie_kj_100g",
+          "label": "joules\n(kJ)/100g"
+        }
+      ],
+      "notes": [
+        "Valeurs pour 100 g de produit, unités dans les libellés/keys.",
+        "1273 cellules artefacts vidées : formules =AI(...) non résolues, mentions informations insuffisantes, erreurs et prose non numérique dans les colonnes de valeurs.",
+        "Valeurs nutritionnelles non sourcées dans le classeur : à vérifier avant usage."
+      ]
+    },
+    "cultures-couverture": {
+      "source_sheet": "ulture de couverture en maraichage",
+      "files": [
+        "data/cultures-couverture.csv",
+        "data/cultures-couverture.json"
+      ],
+      "rows": 17,
+      "columns": [
+        {
+          "key": "famille",
+          "label": "Famille"
+        },
+        {
+          "key": "nom_commun",
+          "label": "Nom commun"
+        },
+        {
+          "key": "nom_latin",
+          "label": "Nom latin"
+        },
+        {
+          "key": "cycle",
+          "label": "Cycle"
+        },
+        {
+          "key": "periode_d_implantation",
+          "label": "Période d'implantation"
+        },
+        {
+          "key": "taux_de_semis_kg_ha",
+          "label": "Taux de semis (kg/ha)"
+        },
+        {
+          "key": "temp_min_germ_c",
+          "label": "Temp. min germ (°C)"
+        },
+        {
+          "key": "mode_de_semis",
+          "label": "Mode de semis"
+        },
+        {
+          "key": "note_de_sursemis",
+          "label": "Note de sursemis"
+        },
+        {
+          "key": "jours_avant_floraison_grain",
+          "label": "Jours avant floraison / grain"
+        },
+        {
+          "key": "apport_n_kg_ha",
+          "label": "Apport N (kg/ha)"
+        },
+        {
+          "key": "destruction",
+          "label": "Destruction"
+        },
+        {
+          "key": "apport_en_melange",
+          "label": "Apport en mélange"
+        }
+      ],
+      "notes": [
+        "Nom de feuille source tel quel dans le classeur.",
+        "- = information absente ou non applicable dans la source."
+      ]
+    },
+    "production-previsionnelle": {
+      "source_sheet": "Feuille 20",
+      "files": [
+        "data/production-previsionnelle.csv",
+        "data/production-previsionnelle.json"
+      ],
+      "rows": 133,
+      "columns": [
+        {
+          "key": "legumes",
+          "label": "LEGUMES"
+        },
+        {
+          "key": "varietes",
+          "label": "VARIETES"
+        },
+        {
+          "key": "quantite_a_produire",
+          "label": "Quantité à produire (c'est ce qu'on trouve dans le tableau récapitulatif des paniers)"
+        },
+        {
+          "key": "rendement_kg_bottes_pieces_m2",
+          "label": "rendt kg ou bottes ou pièces/m2"
+        },
+        {
+          "key": "surface_totale_a_prevoir",
+          "label": "Surface totale à prévoir"
+        },
+        {
+          "key": "date_mise_en_place",
+          "label": "date de mise en place"
+        },
+        {
+          "key": "date_repiquage_godets",
+          "label": "date repiquage godets"
+        },
+        {
+          "key": "date_repiquage_plein_champ_ou_serre",
+          "label": "date de repiquage pc ou serre"
+        },
+        {
+          "key": "date_debut_recolte",
+          "label": "date début de récolte"
+        },
+        {
+          "key": "date_fin_recolte",
+          "label": "date fin de récolte"
+        },
+        {
+          "key": "colonne_sans_titre",
+          "label": "(colonne sans titre dans la source)"
+        },
+        {
+          "key": "quantite_semence_g_m2",
+          "label": "Quantité de semence en g/m2"
+        },
+        {
+          "key": "nombre_graines_par_g",
+          "label": "nbre graine au g"
+        },
+        {
+          "key": "quantite_totale_plants_semences_g",
+          "label": "Quantité totale en g de plants ou semences"
+        },
+        {
+          "key": "observations",
+          "label": "OBSERVATIONS"
+        }
+      ],
+      "notes": [
+        "En-tête source ligne 4 ; les 3 lignes d’introduction ne sont pas des données.",
+        "Rendements moyens du Limousin selon la source, à vérifier avec ses propres rendements.",
+        "Colonne sans titre conservée pour ne perdre aucune valeur."
+      ]
+    }
+  }
 }

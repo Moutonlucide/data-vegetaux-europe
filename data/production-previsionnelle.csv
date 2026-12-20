@@ -1,0 +1,134 @@
+legumes,varietes,quantite_a_produire,rendement_kg_bottes_pieces_m2,surface_totale_a_prevoir,date_mise_en_place,date_repiquage_godets,date_repiquage_plein_champ_ou_serre,date_debut_recolte,date_fin_recolte,colonne_sans_titre,quantite_semence_g_m2,nombre_graines_par_g,quantite_totale_plants_semences_g,observations
+ail,,,"1,5",0,février,,,juil,aout,,64,"0,1",0,gousses
+aromates (bouquet),,,10,0,avril,,mai,,,,,,0,barquette
+arroche (kg),,,"0,5",0,avril,,,,juil.,,,,0,barquette
+aubergines (kg) - serre,"Black Beauty, longue violette, rosa bianca (précoce),",,3,0,mars,avril,avril,juil (plants achetés,oct.,,"0,04",167,0,barquette puis godets
+basilic (bouquet),,,15,0,avril,,mai,juil.,oct.,,"0,02",,0,barquette
+betteraves (kg),"Détroit, Plate Egypte, Crapaudine,…",250,2,125,avril,,,juil.,aout,,1,59,125,barquette
+betteraves (kg),,,2,0,juin,,,sept.,nov/dec,mars,1,,0,
+blette (kg) - serre,,,"1,5",0,15 dec/janvier,,mars,mai,juil,,"0,5",59,0,barquette
+blette (kg),,,"1,5",0,mars,,avril,juil,déc,,"0,5",59,0,barquette
+blette (kg),,,"1,5",0,mai,,juin,juil.,déc.,,"0,5",,0,barquette
+brocoli (kg) -serre,,,"0,5",0,fevrier,,avril,juin,nov.,,"0,03",,0,barquette
+brocoli (kg),,,"0,5",0,mai,,juin,sept,nov.,,"0,03",,0,barquette
+carotte (botte) - serre,"Amsterdam, Nappoli",,5,0,oct/nov,,,avril,juin,,"0,3",,0,72kg
+carotte (botte) - serre,"Amsterdam, Nappoli",,5,0,janvier,,,mai,juil,,"0,3",,0,72kg
+carotte (botte),"Nantaise (terre argileuse), Rodelika (terre argileuse),..",,5,0,mars,,,juil,sept,,"0,3",,0,72kg
+carotte (botte),,,5,0,mai,,,sept,déc,,"0,3",,0,72kg
+carotte (botte),,,5,0,juin,,,oct.,mars,,"0,3",,0,90 kg
+céleri bche (pièce),,,2,0,mars,mai,juin,sept.,déc.,,"0,02",2000,0,barquette puis serre
+céleri rave(kg),,,2,0,février,avril,juin,sept.,déc.,,"0,02",2000,0,barquette puis serre
+cerfeuil (kg),,,"0,5",0,avril,,,juil.,août,,,,0,aromate - 1 bqt = 50g
+cerfeuil (kg),,,"0,5",0,avril,,,oct.,nov.,,,,0,aromate - 1 bqt = 50g
+chicorée (pièce),,,6,0,juillet,,,oct,nov,,"0,2",833,0,
+chicorée (pièce),,,6,0,aout,,,nov,déc,,"0,2",,0,
+chicorée (pièce) - serre,Marquante,,6,0,sept,,,nov,mars,,"0,2",,0,
+chou de Bruxelle,,,"1,5",0,mars,,mai,sept,mars,,"0,04",286,0,
+chou fleur (kg) - serre,,,"0,5",0,février,,,juin,oct.,,"0,03",286,0,"en plus, non programmer dans panier"
+chou fleur (kg),variété chez agrosemences,,"0,5",0,mai,,,juil,oct.,,"0,03",286,0,"en plus, non programmer dans panier"
+chou pommé (kg) - serre,,,2,0,sept,,nov,avril,mai,,"0,04",286,0,barquette
+chou pommé (kg),,,2,0,mars,,mai,sept,,,"0,04",286,0,barquette
+chou pommé (kg),,,2,0,mai,,juin,oct,février,,"0,04",,0,barquette
+chou rave (pièce),,,7,0,mars,,avril,juil.,août,,"0,04",250,0,barquette
+chou rave (pièce),en plus,,7,0,juin,,,sept.,oct.,,"0,04",,0,
+chou rouge,"Rodélika,",,2,0,juillet,,,sept.,,,"0,04",286,0,barquette
+chou rouge,,,2,0,mars,,mai,sept.,,,"0,04",286,0,barquette
+ciboulette (bouquet),,,,,mars,,avril,,,,,,0,aromate -barquette
+concombre (pièce) - serre,,,15,0,mars,,avril,juin,sept.,,"0,05",45,0,godets (quantité/pieds de 10 à 20)
+concombre (pièce),,,15,0,avril,,mai,juil.,sept.,,"0,05",45,0,godets (quantité/pieds de 10 à 20)
+courge (kg),"Potimarron, Green Hokaïdo, Butternut, Rouge vif d'Etampes,...",,5,0,avril,,mai,oct.,déc.,,"0,3","2,5",0,godets
+courgette (kg),,,5,0,mars,,avril,juin,nov,,"0,2","5,9",0,godets
+courgette (kg),,,5,0,avril,,mai,juil.,nov,,"0,2",,0,godets
+courgette (kg),,,5,0,juin,,,juil.,nov,,"0,2",,0,godets
+cresson alinois (bouquet),,,15,0,mars,,,avr.,mai,,,,0,
+cresson alinois (bouquet),,,15,0,aout,,,juin,juin,,,,0,
+crosne,,,,,mars,,,nov.,déc.,,,,0,"en plus, non programmer dans panier"
+échalotte,,,1,0,février,,,juil,sept,,,,0,
+épinard(kg) - serre,,,"0,5",0,janv,,mars,avril,mai,,1,110,0,
+épinard(kg) - serre,,,"0,5",0,sept,,,nov,février,,1,110,0,
+épinard(kg),,,"0,5",0,février,,mars,mai,,,1,110,0,
+épinard(kg),,,"0,5",0,juillet,,,oct.,nov.,,1,,0,
+fenouil (pièce),,,"2,5",0,avril,,mai,juil.,juil.,,"0,4",200,0,barquette
+fenouil (pièce),Géant Mamouth,,"1,5",0,mai,,,aout,nov.,,"0,4",,0,
+fève (kg),Aquadulce,,"0,8",0,février,,,juin,juil,,20,,0,
+fraise frigo (kg),,,"0,5",0,juin,,,sept.,sept.,,,,0,
+haricot grain (kg),"Borlotto, Coco blanc",,"0,6",0,mai,,,oct.,oct.,,12,"1,36",0,
+haricot grain (kg),,,"0,6",0,juin,,,oct.,oct.,,12,,0,
+haricot palette (kg),,,"0,6",0,juin,,,août,oct.,,12,"1,2",0,
+haricot vert (kg) - serre,,,"0,6",0,mars,,,mai,juil,,12,"1,36",0,
+haricot vert (kg),"Pongo, Sainte Victoire",,"0,6",0,avril,,,juin,aout,,12,"1,36",0,
+haricot vert (kg),,,"0,6",0,mai,,,juin,sept.,,12,,0,
+haricot vert (kg),,,"0,6",0,juin,,,juil.,oct.,,12,,0,
+haricot vert (kg),,,"0,6",0,juillet,,,sept,oct.,,12,,0,
+laitue (pièce) - serre,"Célia, Colbert, Verdon, Merveille d'hiver,",,8,0,oct,,,fevrier,mars,,"0,1",1000,0,
+laitue (pièce) - serre,"Unico, Larissa, Carmen, Verdon",,8,0,janv,,,avril,avril,,"0,1",1000,0,
+laitue (pièce),Magenta,,8,0,février,,mars,avr.,mai,,"0,1",1000,0,
+laitue (pièce),Carmen (toute année),,8,0,mars,,avril,mai,mai,,"0,1",,0,barquette
+laitue (pièce),,,8,0,avril,,mai,mai,juin,,"0,1",,0,barquette
+laitue (pièce),,,8,0,avril,,,mai,juin,,"0,1",,0,barquette
+laitue (pièce),,,8,0,mai,,,juin,juin,,"0,1",,0,
+laitue (pièce),,,8,0,mai,,,juin,juin,,"0,1",,0,
+laitue (pièce),,,8,0,juillet,,,oct.,nov.,,"0,1",,0,
+laitue (pièce),,,8,0,aout,,,nov.,déc.,,"0,1",,0,
+laitue (pièce) - serre,,,8,0,sept,,,nov.,déc.,,"0,1",,0,
+mache (kg) - serre,,,"0,5",0,aout,,,oct.,nov,,1,910,0,
+mache (kg) - serre,,,"0,5",0,oct,,,mars,,,1,910,0,
+mache (kg),,,"0,5",0,juillet,,,oct.,déc.,,1,910,0,
+maïs doux (pièce),,,3,0,mai,,,juil.,août,,2,5,0,
+melon (kg) - serre,petit gris de Renne,,2,0,avril,,mai,août,sept.,,"0,06",33,0,godets
+melon (kg),petit gris de Renne,,2,0,avril,,juin,août,sept.,,"0,06",33,0,godets
+mizuna (pièce),,,10,0,mai,,,juil.,déc.,,,,0,
+mizuna (pièce),,,10,0,juillet,,,sept.,déc.,,,,0,
+navet (kg) - serre,,,2,0,février,,,avril,mai,,"0,25",111,0,barquette
+navet (kg),"de Milan, Marteau, Boule d'Or,..",,2,0,06/03/07,,,mai,sept,,"0,25",,0,
+navet (kg),"Globe,…",,2,0,03/07/07,,,oct.,mars,,"0,25",,0,
+oignon blanc (bte de 4) - serre,Lisbonne,,2,0,16/08/07,,oct,mai,juil.,,,,0,gr
+oignon blanc (bte de 4),Lisbonne,,2,0,16/02/07,,,mai,juil.,,12,,0,bulbes
+oignon jaunes,conservation bulbes,,2,0,16/02/07,,,aout,,,12,,0,bulbes (machine rendemant moindre car plus d'écartement - pb si humidité
+oseille (bouquet),,,,,26/04/07,,,juil.,déc.,,,,0,aromate
+panais(kg),,,2,0,01/05/07,,,nov,mars,,"0,3",,0,laisser geler
+pastèque (kg),,,3,0,19/04/07,,01/07/07,sept.,sept.,,"0,06",20,0,godets
+persil (kg) - serre,,,"0,5",0,juillet,,aout,oct,février,,"0,5",,0,1 bqt = 50g - barquette
+persil (kg),,,"0,5",0,01/03/07,,01/04/07,mai,déc.,,"0,5",,0,1 bqt = 50g - barquette
+persil (kg),,,"0,5",0,03/05/07,,,juil.,déc.,,"0,5",,0,
+physalis (kg),,,"0,5",0,12/03/07,15/04/07,01/05/07,sept.,oct.,,,,0,barquette puis godets
+physalis (kg),,,"0,5",0,19/04/07,15/05/07,01/06/07,sept.,oct.,,,,0,barquette puis godets
+piment (pièce),,,15,0,12/03/07,,01/05/07,août,oct.,,"0,04",,0,"en plus, non programmer dans panier"
+poireau (kg),"Saint Victor,…",,"1,5",0,21/02/07,,01/05/07,juil,sept,,"0,2",333,0,barquette
+poireau (kg) (tagette),"Atlanta, Bleu de Solaise",,"1,5",0,21/03/07,,01/06/07,sept,déc,,"0,2",333,0,barquette
+poireau (kg),,,"1,5",0,21/04/07,,01/07/07,déc,février,,"0,2",333,0,barquette
+pois (kg),Douce Provence,,"0,6",0,13/02/07,,,juin,juil,,12,,0,
+pois (kg),,,"0,6",0,12/03/07,,,juin,juil,,12,,0,
+poivron (pièce) - serre,,,10,0,12/03/07,15/04/07,01/05/07,août,oct.,,"0,04",121,0,barquette puis godets
+poivron (pièce),,,10,0,19/04/07,15/05/07,01/06/07,sept.,oct.,,"0,04",,0,barquette puis godets
+pomme de terre - serre,,,2,0,05/03/07,,,juin,,,,,0,
+pomme de terre (lin ou ricin anti doryphore),"Nicolas, Emeraude,..",,2,0,06/04/07,,,aout,sept,,,,0,
+radis (botte) - serre,Flamboyant,,5,0,05/03/07,,,avr.,mai,,"0,5",125,0,(de 4 à 6)
+radis (botte) - serre,,,5,0,15/03/07,,,avr.,mai,,"0,5",,0,
+radis (botte) - serre,,,5,0,01/04/07,,,mai,mai,,"0,5",,0,
+radis (botte),,,5,0,13/04/07,,,mai,juin,,"0,5",,0,
+radis (botte),,,5,0,01/05/07,,,juin,juin,,"0,5",,0,
+radis (botte),,,5,0,10/05/07,,,juin,juil.,,"0,5",,0,
+radis (botte),,,5,0,06/06/07,,,juil.,juil.,,"0,5",,0,
+radis (botte),,,5,0,15/06/07,,,juil.,août,,"0,5",,0,
+radis (botte),,,5,0,03/07/07,,,août,août,,"0,5",,0,
+radis (botte),,,5,0,12/07/07,,,août,sept.,,"0,5",,0,
+radis (botte),,,5,0,01/08/07,,,sept.,sept.,,"0,5",,0,
+radis (botte),,,5,0,17/08/07,,,sept.,oct.,,"0,5",,0,
+radis (botte),,,5,0,05/09/07,,,oct.,nov,,"0,5",,0,
+radis (botte) - serre,,,5,0,19/09/07,,,oct,nov,,"0,5",,0,
+radis (botte) - serre,,,5,0,19/10/07,,,nov.,déc.,,"0,5",,0,
+radis (botte) - serre,,,5,0,19/11/07,,,déc,janv,,"0,5",,0,
+radis (botte) - serre,,,5,0,19/12/07,,,janv,février,,"0,5",,0,
+radis (botte) - serre,,,5,0,19/01/08,,,février,mars,,"0,5",,0,
+radis noir (kg),,,2,0,03/07/07,,,oct.,déc.,,"0,5",,0,
+radis noir (kg),,,2,0,01/08/07,,,nov.,déc.,,"0,5",,0,
+radis noir (kg),,,2,0,05/09/07,,,déc.,déc.,,"0,5",,0,
+radis rouge (kg) - serre,,,2,0,16/02/07,,,avr.,mai,,"0,5",125,0,
+radis rouge (kg),,,2,0,05/03/07,,,mai,juin,,"0,5",,0,
+radis rouge (kg),,,2,0,03/07/07,,,sept.,oct.,,"0,5",,0,
+radis rouge (kg),en plus,,2,0,01/08/07,,,oct.,nov.,,"0,5",,0,
+roquette (bouquet),,,15,0,01/03/07,,,mai,juin,,,,0,
+roquette (bouquet),,,15,0,03/05/07,,,juil.,août,,,,0,
+roquette (bouquet),,,15,0,05/08/07,,,oct.,nov.,,,,0,
+roquette (bouquet),,,15,0,01/09/07,,,nov.,déc.,,,,0,
