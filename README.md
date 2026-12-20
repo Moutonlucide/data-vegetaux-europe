@@ -2,6 +2,10 @@
 
 Base de données ouverte de **337 plantes** utiles au potager et au jardin nourricier en Europe : légumes, fruits, aromatiques, fleurs et plantes auxiliaires.
 
+🌍 **Notre ambition : en faire, avec vous, la plus grande base de données ouverte de plantes utiles au monde** — tous climats, tous continents, toutes langues. Jardiniers, maraîchers, semenciers, botanistes, développeurs : votre connaissance locale est exactement ce qui manque à cette base. [Rejoignez-nous ↓](#contribuer--aidez-nous-à-construire-la-plus-grande-base-de-plantes-utiles-au-monde-)
+
+*Our ambition: build together the world's largest open database of useful garden plants. Contributions in French or English welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).*
+
 ## Contenu
 
 - [`data/vegetaux.csv`](data/vegetaux.csv) / [`data/vegetaux.json`](data/vegetaux.json) — plantes, 337 lignes et 33 colonnes.
@@ -30,9 +34,17 @@ Les compagnonnages, plantes à éviter et bénéfices annoncés sont des **indic
 
 ⚠️ **Licence à confirmer par le mainteneur avant réutilisation.** Aucune licence n'est encore accordée par ce dépôt : la provenance complète des données d'origine doit être documentée, puis une licence ouverte (par exemple CC BY 4.0) pourra être ajoutée ici. En attendant, considérez les données comme consultables, pas encore librement réutilisables.
 
-## Contribuer
+## Contribuer — aidez-nous à construire la plus grande base de plantes utiles au monde 🌍
 
-Corrections et compléments bienvenus par issue ou pull request : précisez la plante, le champ concerné et votre source. Les contributions par petits lots sourcés sont préférées aux imports massifs.
+**Tout le monde peut contribuer, pas besoin de savoir coder.** Une plante de votre région absente de la base ? Une association qui marche chez vous ? Un rendement mesuré ? C'est exactement ce qu'on cherche.
+
+- 🌱 **[Proposer une nouvelle plante](https://github.com/Moutonlucide/data-vegetaux-europe/issues/new?template=nouvelle-plante.yml)** — modèle guidé, même incomplet si sourcé.
+- ✏️ **[Corriger ou compléter une fiche](https://github.com/Moutonlucide/data-vegetaux-europe/issues/new?template=correction.yml)** — plante, champ, valeur, source.
+- 📖 **[Guide de contribution](CONTRIBUTING.md)** — règles de sources, niveaux de preuve (sourcé / observation / traditionnel), licence et droits.
+
+Contributions très attendues : plantes des climats tropicaux, arides, montagnards et australs ; variétés locales et anciennes ; rendements réels ; pollinisateurs et ravageurs observés ; traductions des noms communs ; sources pour les valeurs nutritionnelles.
+
+Règle d'or : **des faits sourcés, jamais de texte copié**, par petits lots. Merci ! 🐑🌱
 
 ## Projet lié
 
